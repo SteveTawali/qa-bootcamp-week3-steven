@@ -56,3 +56,32 @@ You should see `1 passed`. Because `pytest.ini` puts `src` on the path, your tes
 from chatbot import ask, all_answers
 from agent import run_agent
 ```
+## Week 3 Day 12 – SQL and Python Practice
+
+### SQL Data Quality Checks
+Added `sql/data-quality.sql` with five queries checking:
+- Orders referencing non-existent customers.
+- Duplicate customer emails.
+- Invalid order-item quantities.
+- Negative product stock.
+- Orders without order items.
+
+### Python Basics
+Added three beginner exercises in `python_basics/`:
+- `dictionaries.py` – dictionary creation, accessing values and using `.get()`.
+- `functions.py` – function definitions, parameters and function calls.
+- `conditionals.py` – conditional logic using `if`, `elif` and `else`.
+
+### Python Profile Validator
+Added `src/profile_validator.py`, recreating the Week 2 TypeScript profile validator in Python. It safely handles missing `settings` and `notifications` keys.
+
+### How to Run
+
+```bash
+python python_basics/dictionaries.py
+python python_basics/functions.py
+python python_basics/conditionals.py
+python src/profile_validator.py
+```
+
+Run the SQL queries in DBeaver using `data/shop.db`.
